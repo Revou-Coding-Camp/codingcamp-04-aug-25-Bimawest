@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo List</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="todo-container">
+        <h1>Todo List</h1>
+
+        <div class="input-group">
+            <input type="text" id="task-input" placeholder="Add a todo ...">
+            <input type="date" id="due-date-input">
+            <button id="add-btn">+</button>
+        </div>
+
+        <div class="controls">
+            <div class="filter-dropdown">
+                <button id="filter-toggle-btn" class="filter-button">Filter</button>
+                <ul class="filter-options">
+                    <li>
+                        <button id="filter-all-option">Semua</button>
+                    </li>
+                    <li>
+                        <button id="filter-active">Aktif</button>
+                    </li>
+                    <li>
+                        <button id="filter-done">Selesai</button>
+                    </li>
+                </ul>
+            </div>
+            <button id="delete-all-btn" class="delete-all">DELETE ALL</button>
+        </div>
+
+        <div class="task-list">
+            <div class="task-info">
+                <span id="filter-status">Filter: Semua</span>
+            </div>
+            <table id="task-table">
+                <thead>
+                    <tr>
+                        <th>TASK</th>
+                        <th>DUE DATE</th>
+                        <th>STATUS</th>
+                        <th>ACTIONS</th>
+                    </tr>
+                </thead>
+                <tbody id="task-list-tbody">
+                    </tbody>
+            </table>
+            <p id="no-task-msg" class="no-task">No task found</p>
+        </div>
+    </div>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
