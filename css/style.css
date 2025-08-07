@@ -81,6 +81,14 @@ body {
     display: inline-block;
 }
 
+.material-symbols-outlined {
+  font-variation-settings:
+  'FILL' 0,
+  'wght' 400,
+  'GRAD' 0,
+  'opsz' 24
+}
+
 .filter-options {
     display: none;
     position: absolute;
